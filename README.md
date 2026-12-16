@@ -9,6 +9,14 @@ Atualmente, estou aprofundando meus conhecimentos em bancos de dados relacionais
 ---
 ### 🤖 Linguagens e Tecnologias
 
+<img 
+    align="left" 
+    alt="Oracle"
+    title="Oracle" 
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" 
+/>
 ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
@@ -23,24 +31,21 @@ Atualmente, estou aprofundando meus conhecimentos em bancos de dados relacionais
 
 ---
 
-### 📚 Atualmente estudando
-
-- Modelagem e estruturação de bancos de dados relacionais.
-- SQL e desenvolvimento de consultas.
-- Administração e gerenciamento de bancos de dados.
-- Análise de dados e Business Intelligence.
-- Programação orientada a objetos com C#.
-- Desenvolvimento de aplicações.
-- Python aplicado à análise de dados.
-- Git e GitHub para controle de versão e colaboração.
-
----
-
 ### 📈 Estatísticas do GitHub
 
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=pcappia&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pcappia&theme=tokyonight&layout=compact&langs_count=8"/>
+<p>
+  <img align="left" 
+    alt="GitHub Stats" 
+    height="200" 
+    style="padding-right: 10px;" 
+    src="https://github-readme-stats.vercel.app/api?username=pcappia&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br"
+  />
+
+  <img align="left" 
+      alt="GitHub Stats" 
+      height="200" 
+      src="https://github-readme-stats.vercel.app/api/top-langs/?username=pcappia&theme=tokyonight&layout=compact&langs_count=8"
+  />
 </p>
 
 ---
