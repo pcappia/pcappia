@@ -90,14 +90,6 @@ Atualmente, estou aprofundando meus conhecimentos em bancos de dados relacionais
     src="https://cdn.simpleicons.org/github/FFFFFF" 
 />
 
-<img 
-    align="left" 
-    alt="GitHub Desktop"
-    title="GitHub Desktop" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.simpleicons.org/github/FFFFFF" 
-/>
 <br>
 ---
 
