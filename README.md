@@ -93,8 +93,6 @@ Atualmente, estou aprofundando meus conhecimentos em bancos de dados relacionais
 <br>
 <br>
 
----
-
 ### 📈 Estatísticas do GitHub
 
 <p>
@@ -112,13 +110,4 @@ Atualmente, estou aprofundando meus conhecimentos em bancos de dados relacionais
   />
 </p>
 
-<br>
-<br>
-
----
-
-### 📫 Vamos nos conectar?
-
-- **LinkedIn:** [Pâmela Cappia](https://www.linkedin.com/in/p%C3%A2melacappia/)
-- **GitHub:** [@pcappia](https://github.com/pcappia)
 
