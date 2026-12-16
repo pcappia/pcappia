@@ -15,7 +15,7 @@ Atualmente, estou aprofundando meus conhecimentos em bancos de dados relacionais
     title="Oracle" 
     width="30px" 
     style="padding-right: 10px;" 
-    src="https://cdn.simpleicons.org/oracle" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/oracle/oracle-original.svg" 
 />
 
 <img 
@@ -33,7 +33,7 @@ Atualmente, estou aprofundando meus conhecimentos em bancos de dados relacionais
     title="SQL Server" 
     width="30px" 
     style="padding-right: 10px;" 
-    src="https://cdn.simpleicons.org/microsoftsqlserver" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" 
 />
 
 <img 
@@ -51,7 +51,7 @@ Atualmente, estou aprofundando meus conhecimentos em bancos de dados relacionais
     title="C#" 
     width="30px" 
     style="padding-right: 10px;" 
-    src="https://cdn.simpleicons.org/csharp" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" 
 />
 
 <img 
@@ -69,7 +69,7 @@ Atualmente, estou aprofundando meus conhecimentos em bancos de dados relacionais
     title="Excel" 
     width="30px" 
     style="padding-right: 10px;" 
-    src="https://cdn.simpleicons.org/microsoftexcel" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftoffice/microsoftoffice-original.svg" 
 />
 
 <img 
@@ -87,7 +87,7 @@ Atualmente, estou aprofundando meus conhecimentos em bancos de dados relacionais
     title="GitHub" 
     width="30px" 
     style="padding-right: 10px;" 
-    src="https://cdn.simpleicons.org/github" 
+    src="https://cdn.simpleicons.org/github/FFFFFF" 
 />
 
 <img 
@@ -96,9 +96,9 @@ Atualmente, estou aprofundando meus conhecimentos em bancos de dados relacionais
     title="GitHub Desktop" 
     width="30px" 
     style="padding-right: 10px;" 
-    src="https://cdn.simpleicons.org/githubdesktop" 
+    src="https://cdn.simpleicons.org/github/FFFFFF" 
 />
-
+<br>
 ---
 
 ### 📈 Estatísticas do GitHub
