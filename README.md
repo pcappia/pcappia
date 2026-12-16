@@ -111,6 +111,8 @@ Atualmente, estou aprofundando meus conhecimentos em bancos de dados relacionais
   />
 </p>
 
+<br>
+
 ---
 
 ### 📫 Vamos nos conectar?
