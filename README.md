@@ -15,7 +15,7 @@ Atualmente, estou aprofundando meus conhecimentos em bancos de dados relacionais
     title="Oracle" 
     width="30px" 
     style="padding-right: 10px;" 
-    src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" 
+    src="https://www.google.com/imgres?q=oracle%20database&imgurl=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F41QodfboFdL.png&imgrefurl=https%3A%2F%2Fwww.amazon.com.br%2FOracle-DB-11g-Errors-Guide%2Fdp%2FB00NJSSFR0&docid=uNUqtAY0upsvzM&tbnid=ERK8Au6xH9NdcM&vet=12ahUKEwi8poeg0NiYAxUyG7kGHcb_EEkQnPAOegQIWhAA..i&w=512&h=512&hcb=2&ved=2ahUKEwi8poeg0NiYAxUyG7kGHcb_EEkQnPAOegQIWhAA" 
 />
 ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
