@@ -1,14 +1,13 @@
-# Olá! Eu sou a Pâmela Cappia
+# 👩🏻‍💻 Pâmela Cappia
 
-### Estudante de Banco de Dados | Análise de Dados | Desenvolvimento C#
+**`Estudante de Banco de Dados | Análise de Dados | Desenvolvimento C#`**
 
-Sou estudante de **Tecnologia em Banco de Dados na FATEC Bauru** e estou direcionando minha carreira para a área de tecnologia, com foco em bancos de dados, análise de dados, Business Intelligence (BI) e desenvolvimento de software.
-
+Futura tecnóloga em Banco de Dados, e estou direcionando minha carreira para a área de  análise de dados, Business Intelligence (BI) e desenvolvimento de software.
 Tenho interesse em desenvolver soluções que integrem gerenciamento de dados, programação e análise de informações, buscando transformar dados em recursos estratégicos para a tomada de decisões.
-
 Atualmente, estou aprofundando meus conhecimentos em bancos de dados relacionais, SQL, desenvolvimento com C#, Python e ferramentas de análise de dados.
 
 ---
+### 🤖 Linguagens e Tecnologias
 
 ### 🗄️ Banco de Dados
 
