@@ -91,6 +91,7 @@ Atualmente, estou aprofundando meus conhecimentos em bancos de dados relacionais
 />
 
 <br>
+
 ---
 
 ### 📈 Estatísticas do GitHub
