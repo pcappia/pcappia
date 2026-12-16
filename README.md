@@ -15,7 +15,7 @@ Atualmente, estou aprofundando meus conhecimentos em bancos de dados relacionais
     title="Oracle" 
     width="30px" 
     style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/oracle/original.svg" 
+    src="https://cdn.simpleicons.org/oracle" 
 />
 
 <img 
@@ -24,7 +24,7 @@ Atualmente, estou aprofundando meus conhecimentos em bancos de dados relacionais
     title="MySQL" 
     width="30px" 
     style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/original.svg" 
+    src="https://cdn.simpleicons.org/mysql" 
 />
 
 <img 
@@ -33,16 +33,70 @@ Atualmente, estou aprofundando meus conhecimentos em bancos de dados relacionais
     title="SQL Server" 
     width="30px" 
     style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/original.svg" 
+    src="https://cdn.simpleicons.org/microsoftsqlserver" 
 />
 
 <img 
     align="left" 
-    alt="SQL Developer"
-    title="SQL Developer" 
+    alt="Python"
+    title="Python" 
     width="30px" 
     style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqldeveloper/sqldeveloper-plain.svg" 
+    src="https://cdn.simpleicons.org/python" 
+/>
+
+<img 
+    align="left" 
+    alt="C#"
+    title="C#" 
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.simpleicons.org/csharp" 
+/>
+
+<img 
+    align="left" 
+    alt="JavaScript"
+    title="JavaScript" 
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.simpleicons.org/javascript" 
+/>
+
+<img 
+    align="left" 
+    alt="Excel"
+    title="Excel" 
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.simpleicons.org/microsoftexcel" 
+/>
+
+<img 
+    align="left" 
+    alt="Git"
+    title="Git" 
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.simpleicons.org/git" 
+/>
+
+<img 
+    align="left" 
+    alt="GitHub"
+    title="GitHub" 
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.simpleicons.org/github" 
+/>
+
+<img 
+    align="left" 
+    alt="GitHub Desktop"
+    title="GitHub Desktop" 
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.simpleicons.org/githubdesktop" 
 />
 
 ---
